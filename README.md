@@ -1,0 +1,1 @@
+# Estudio-experimental-y-numerico-del-efecto-Janssen-cuasi-unidimensional-en-discos-fotoelasticos
